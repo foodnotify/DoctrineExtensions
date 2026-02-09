@@ -42,6 +42,7 @@ class Attribute extends AbstractAnnotationDriver
         'time_immutable',
         'datetime',
         'datetime_immutable',
+        'datetime_immutable_utc',
         'datetimetz',
         'datetimetz_immutable',
         'timestamp',
